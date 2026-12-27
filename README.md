@@ -42,7 +42,7 @@ I am continuously advancing my skill set in backend architecture, AI/Computer Vi
 ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white) ![MS SQL](https://img.shields.io/badge/Microsoft_SQL_Server-CC292B?style=for-the-badge&logo=microsoftsqlserver&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 
 **DevOps, Tools & API Management**  
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black) ![Scalar](https://img.shields.io/badge/Scalar-1B1F23?style=for-the-badge&logo=scalar&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 **AI, Data Science & Computer Vision**  
 ![YOLO](https://img.shields.io/badge/YOLO-00FFFF?style=for-the-badge&logo=yolo&logoColor=black) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white) ![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white) ![Data Mining](https://img.shields.io/badge/Data_Mining-00599C?style=for-the-badge&logo=python&logoColor=white)
@@ -55,7 +55,7 @@ I am continuously advancing my skill set in backend architecture, AI/Computer Vi
 - **Database Management:** Oracle (ODP.NET), PostgreSQL (Npgsql), MS SQL, MySQL, Relational Database Design (ERD).
 - **Mobile & Frontend:** Flutter, Firebase, HTML5, CSS3, JavaScript.
 - **AI & Data Science:** Computer Vision (OpenCV, YOLO), Machine Learning, Data Mining.
-- **Tools & Methodologies:** Docker, Postman, Scalar, Git, SDLC, Agile / Scrum.
+- **Tools & Methodologies:** Docker, Postman, Swagger, Scalar, Git, SDLC, Agile / Scrum.
 
 ---
 
@@ -63,7 +63,7 @@ I am continuously advancing my skill set in backend architecture, AI/Computer Vi
 
 - **Enterprise Backend Solutions:** Designing RESTful Web APIs and scalable N-Tier architectures with .NET Core and relational databases.
 - **Computer Vision & Machine Learning:** Developing object detection and deep learning pipelines using YOLO, OpenCV, and Python.
-- **DevOps & Testing:** Containerizing backend environments with Docker and testing API workflows using Postman and Scalar.
+- **DevOps & Testing:** Containerizing backend environments with Docker and testing API workflows using Postman, Swagger, and Scalar.
 - **Mobile Applications:** Building cross-platform applications with Flutter and Firebase.
 
 <br>
